@@ -1,36 +1,29 @@
 
-
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-    <!-- Home Page -->
     <url>
-        <loc>https://yourdomain.com/index.html</loc>
+        <loc>https://vehicle.com/index.html</loc>
         <priority>1.0</priority>
     </url>
 
-    <!-- Vehicle Parts Page -->
     <url>
-        <loc>https://yourdomain.com/parts.html</loc>
+        <loc>https://vehicle.com/parts.html</loc>
         <priority>0.8</priority>
     </url>
 
-    <!-- Vehicle Services Page -->
     <url>
-        <loc>https://yourdomain.com/services.html</loc>
+        <loc>https://vehicle.com/services.html</loc>
         <priority>0.8</priority>
     </url>
 
-    <!-- Login Page -->
     <url>
-        <loc>https://yourdomain.com/login.html</loc>
+        <loc>https://vehicle.com/login.html</loc>
         <priority>0.5</priority>
     </url>
 
-    <!-- Register Page -->
     <url>
-        <loc>https://yourdomain.com/register.html</loc>
+        <loc>https://vehicle.com/register.html</loc>
         <priority>0.5</priority>
     </url>
 
