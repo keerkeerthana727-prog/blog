@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spare Parts | Vehicle Spare Parts Sales Portal</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <div class="container topbar">
+    <a class="brand" href="index.html"><span class="brand-ico">🚗</span><span>Vehicle Spare Parts<b>Sales Portal</b></span></a>
+    <div class="nav-actions"><a class="btn btn-primary btn-sm" href="services.html">Book a Service</a></div>
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menu">☰</label>
+  </div>
+  <nav class="nav-links"><div class="container"><ul><li><a href="index.html">Home</a></li><li><a href="parts.html" class="active">Spare Parts</a></li><li><a href="services.html">Vehicle Services</a></li><li><a href="login.html">Login</a></li><li><a href="register.html">Register</a></li></ul></div></nav>
+</header>
+<main class="container section parts-wrap">
+  <input class="filter-radio" type="radio" name="cat" id="c-all" checked><input class="filter-radio" type="radio" name="cat" id="c-engine"><input class="filter-radio" type="radio" name="cat" id="c-brake"><input class="filter-radio" type="radio" name="cat" id="c-elec"><input class="filter-radio" type="radio" name="cat" id="c-tyre"><input class="filter-radio" type="radio" name="cat" id="c-filter"><input class="filter-radio" type="radio" name="cat" id="c-battery"><input class="filter-radio" type="radio" name="cat" id="c-light"><input class="filter-radio" type="radio" name="cat" id="c-acc">
+  <div class="page-head"><h1>Spare Parts</h1><p class="muted">Choose a category to filter the parts.</p></div>
+  <div class="cat-chips" style="margin:0 0 22px"><label class="chip-label" for="c-all">All</label><label class="chip-label" for="c-engine">Engine Parts</label><label class="chip-label" for="c-brake">Brake Parts</label><label class="chip-label" for="c-elec">Electrical Parts</label><label class="chip-label" for="c-tyre">Tyres</label><label class="chip-label" for="c-filter">Filters</label><label class="chip-label" for="c-battery">Batteries</label><label class="chip-label" for="c-light">Lights</label><label class="chip-label" for="c-acc">Accessories</label></div>
+  <div class="grid products"><article class="card pcard" data-cat="brake">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fde2e2,#fff)"><span>🛑</span></div><span class="tag">Brake Parts</span></div>
+  <div class="pbody"><h3>Ceramic Brake Pad Set</h3><div class="meta">🚘 For: Car</div><p class="short">Low-dust ceramic brake pads giving quiet, smooth stopping power. Fits most hatchbacks and sedans.</p>
+  <div class="prow"><span class="price">₹1,850</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="brake">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fde2e2,#fff)"><span>🛑</span></div><span class="tag">Brake Parts</span></div>
+  <div class="pbody"><h3>Ventilated Disc Brake Rotor</h3><div class="meta">🚘 For: Car</div><p class="short">Precision-machined ventilated rotor that resists warping and cools quickly during heavy braking.</p>
+  <div class="prow"><span class="price">₹3,200</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="brake">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fde2e2,#fff)"><span>🛑</span></div><span class="tag">Brake Parts</span></div>
+  <div class="pbody"><h3>Drum Brake Shoe Set</h3><div class="meta">🚘 For: Bike</div><p class="short">Durable friction lining brake shoes for 100-150cc commuter motorcycles.</p>
+  <div class="prow"><span class="price">₹650</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="engine">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fde8d7,#fff)"><span>⚙️</span></div><span class="tag">Engine Parts</span></div>
+  <div class="pbody"><h3>Iridium Spark Plug (Set of 4)</h3><div class="meta">🚘 For: Car</div><p class="short">Long-life iridium spark plugs for better ignition, mileage and smoother idle.</p>
+  <div class="prow"><span class="price">₹1,480</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="engine">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fde8d7,#fff)"><span>⚙️</span></div><span class="tag">Engine Parts</span></div>
+  <div class="pbody"><h3>Piston Ring Kit</h3><div class="meta">🚘 For: Bike</div><p class="short">Complete piston ring set for engine overhaul. Improves compression and reduces oil burning.</p>
+  <div class="prow"><span class="price">₹920</span><span class="badge b-low">Only 8 left</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="engine">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fde8d7,#fff)"><span>⚙️</span></div><span class="tag">Engine Parts</span></div>
+  <div class="pbody"><h3>Timing Belt Kit</h3><div class="meta">🚘 For: Car</div><p class="short">Timing belt with tensioner and idler pulley. Recommended replacement every 60,000 km.</p>
+  <div class="prow"><span class="price">₹4,200</span><span class="badge b-out">Out of stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button" disabled>Add to Cart</button><button class="btn btn-primary btn-sm" type="button" disabled>Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="filter">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#dbeafe,#fff)"><span>🌀</span></div><span class="tag">Filters</span></div>
+  <div class="pbody"><h3>Spin-on Oil Filter</h3><div class="meta">🚘 For: Universal</div><p class="short">High-capacity oil filter that traps dirt and keeps engine oil clean between changes.</p>
+  <div class="prow"><span class="price">₹280</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="filter">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#dbeafe,#fff)"><span>🌀</span></div><span class="tag">Filters</span></div>
+  <div class="pbody"><h3>Air Filter Element</h3><div class="meta">🚘 For: Car</div><p class="short">High-flow paper air filter for better engine breathing and fuel economy.</p>
+  <div class="prow"><span class="price">₹540</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="filter">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#dbeafe,#fff)"><span>🌀</span></div><span class="tag">Filters</span></div>
+  <div class="pbody"><h3>Heavy-Duty Fuel Filter</h3><div class="meta">🚘 For: Truck</div><p class="short">Water-separating diesel fuel filter designed for trucks and commercial vehicles.</p>
+  <div class="prow"><span class="price">₹760</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="battery">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#dcfce7,#fff)"><span>🔋</span></div><span class="tag">Batteries</span></div>
+  <div class="pbody"><h3>12V 65Ah Car Battery</h3><div class="meta">🚘 For: Car</div><p class="short">Maintenance-free battery with 48-month warranty and strong cold-start performance.</p>
+  <div class="prow"><span class="price">₹6,800</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="battery">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#dcfce7,#fff)"><span>🔋</span></div><span class="tag">Batteries</span></div>
+  <div class="pbody"><h3>12V 9Ah Bike Battery</h3><div class="meta">🚘 For: Bike</div><p class="short">Sealed, leak-proof battery for motorcycles and scooters with electric start.</p>
+  <div class="prow"><span class="price">₹1,950</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="tyre">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#e4e7ec,#fff)"><span>🛞</span></div><span class="tag">Tyres</span></div>
+  <div class="pbody"><h3>Radial Tubeless Tyre 185/65 R15</h3><div class="meta">🚘 For: Car</div><p class="short">All-season radial tyre with excellent wet grip and long tread life.</p>
+  <div class="prow"><span class="price">₹4,650</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="tyre">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#e4e7ec,#fff)"><span>🛞</span></div><span class="tag">Tyres</span></div>
+  <div class="pbody"><h3>Bike Tyre 90/90-17</h3><div class="meta">🚘 For: Bike</div><p class="short">Tubeless motorcycle tyre with deep grooves for stable cornering on all roads.</p>
+  <div class="prow"><span class="price">₹1,750</span><span class="badge b-low">Only 3 left</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="light">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fef9c3,#fff)"><span>💡</span></div><span class="tag">Lights</span></div>
+  <div class="pbody"><h3>LED Headlight Bulb Pair (H4)</h3><div class="meta">🚘 For: Car</div><p class="short">Super-bright 6000K LED headlight bulbs. Plug-and-play fitting.</p>
+  <div class="prow"><span class="price">₹1,350</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="light">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fef9c3,#fff)"><span>💡</span></div><span class="tag">Lights</span></div>
+  <div class="pbody"><h3>Fog Lamp Kit</h3><div class="meta">🚘 For: Car</div><p class="short">Pair of wide-beam fog lamps with wiring harness and switch.</p>
+  <div class="prow"><span class="price">₹2,100</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="elec">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fff3c4,#fff)"><span>⚡</span></div><span class="tag">Electrical Parts</span></div>
+  <div class="pbody"><h3>Alternator 12V 90A</h3><div class="meta">🚘 For: Car</div><p class="short">OEM-fit alternator that keeps your battery charged reliably.</p>
+  <div class="prow"><span class="price">₹7,900</span><span class="badge b-low">Only 6 left</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="elec">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#fff3c4,#fff)"><span>⚡</span></div><span class="tag">Electrical Parts</span></div>
+  <div class="pbody"><h3>Starter Motor</h3><div class="meta">🚘 For: Truck</div><p class="short">Heavy-duty starter motor with high-torque gear reduction for diesel engines.</p>
+  <div class="prow"><span class="price">₹8,600</span><span class="badge b-low">Only 5 left</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="acc">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#ede9fe,#fff)"><span>🧰</span></div><span class="tag">Accessories</span></div>
+  <div class="pbody"><h3>Car Floor Mat Set</h3><div class="meta">🚘 For: Car</div><p class="short">5-piece anti-slip floor mats. Waterproof and easy to wash.</p>
+  <div class="prow"><span class="price">₹1,250</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="acc">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#ede9fe,#fff)"><span>🧰</span></div><span class="tag">Accessories</span></div>
+  <div class="pbody"><h3>Bike Mobile Phone Holder</h3><div class="meta">🚘 For: Bike</div><p class="short">Vibration-resistant handlebar mount that fits phones up to 6.7 inches.</p>
+  <div class="prow"><span class="price">₹450</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article><article class="card pcard" data-cat="acc">
+  <div class="pimg"><div class="ph" style="background:linear-gradient(135deg,#ede9fe,#fff)"><span>🧰</span></div><span class="tag">Accessories</span></div>
+  <div class="pbody"><h3>Bus Wiper Blade Set</h3><div class="meta">🚘 For: Bus</div><p class="short">Extra-long windscreen wiper blades for buses. Streak-free wiping in heavy rain.</p>
+  <div class="prow"><span class="price">₹890</span><span class="badge b-in">In stock</span></div>
+  <div class="pbtns two"><button class="btn btn-outline btn-sm" type="button">Add to Cart</button><button class="btn btn-primary btn-sm" type="button">Buy Now</button></div></div>
+</article></div>
+</main>
+<footer class="site-footer">
+  <div class="container"><div class="footer-grid">
+    <div><div class="brand" style="margin-bottom:10px"><span class="brand-ico">🚗</span><span>Vehicle Spare Parts<b>Sales Portal</b></span></div><p>Genuine spare parts and trusted vehicle servicing, delivered to your door.</p></div>
+    <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="parts.html">Spare Parts</a><a href="services.html">Book a Service</a></div>
+    <div><h4>Account</h4><a href="login.html">Login</a><a href="register.html">Register</a></div>
+    <div><h4>Contact</h4><p>📍 12 Auto Nagar, Bengaluru</p><p>📞 +91 98765 43210</p><p>✉️ support@vsparts.demo</p></div>
+  </div></div>
+  <div class="footer-bottom">© 2026 Vehicle Spare Parts Sales Portal · College project demo</div>
+</footer>
+</body>
+</html>
